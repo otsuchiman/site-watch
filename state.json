@@ -2,6 +2,9 @@
  "sites": {
   "みせコレ": {
    "seen": [
+    "https://mise-colle.com/46068/",
+    "https://mise-colle.com/46034/",
+    "https://mise-colle.com/46046/",
     "https://mise-colle.com/46024/",
     "https://mise-colle.com/46015/",
     "https://mise-colle.com/46005/",
@@ -208,6 +211,9 @@
   },
   "虹色マーチ(chalkmessages)": {
    "seen": [
+    "https://chalkmessages.org/kizugawa-animal-hospital/",
+    "https://chalkmessages.org/support-for-the-elderly-in-nara/",
+    "https://chalkmessages.org/nagoya-handyman-services/",
     "https://chalkmessages.org/large-tomato/",
     "https://chalkmessages.org/natural-wine-from-japan/",
     "https://chalkmessages.org/pet-shop-in-toyota/",
@@ -589,6 +595,10 @@
   },
   "暮らしアルバム": {
    "seen": [
+    "https://kurashi-album.com/essay/tile-diagnosis-inspection-method-cost/",
+    "https://kurashi-album.com/company/11058/",
+    "https://kurashi-album.com/company/11056/",
+    "https://kurashi-album.com/company/11054/",
     "https://kurashi-album.com/essay/mansion-wall-vs-frame-structure/",
     "https://kurashi-album.com/company/11051/",
     "https://kurashi-album.com/company/11040/",
@@ -774,6 +784,6 @@
  },
  "quota": {
   "month": "2026-12",
-  "sent": 3
+  "sent": 4
  }
 }

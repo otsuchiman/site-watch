@@ -595,6 +595,12 @@
   },
   "暮らしアルバム": {
    "seen": [
+    "https://kurashi-album.com/company/11069/",
+    "https://kurashi-album.com/company/11068/",
+    "https://kurashi-album.com/company/11066/",
+    "https://kurashi-album.com/company/11064/",
+    "https://kurashi-album.com/company/11062/",
+    "https://kurashi-album.com/company/11060/",
     "https://kurashi-album.com/essay/tile-diagnosis-inspection-method-cost/",
     "https://kurashi-album.com/company/11058/",
     "https://kurashi-album.com/company/11056/",
@@ -784,6 +790,6 @@
  },
  "quota": {
   "month": "2026-12",
-  "sent": 4
+  "sent": 5
  }
 }

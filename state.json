@@ -273,6 +273,7 @@
   },
   "ココイコ(cocoico)": {
    "seen": [
+    "https://cocoico.jp/places/stservice-nagoya-533-du37331/",
     "https://cocoico.jp/places/sakura-daiko-kitakyushu-du33889/",
     "https://cocoico.jp/places/en-from-the-barber-hp5230/",
     "https://cocoico.jp/places/aroma-orange-hikone/",
@@ -791,6 +792,6 @@
  },
  "quota": {
   "month": "2026-12",
-  "sent": 6
+  "sent": 7
  }
 }

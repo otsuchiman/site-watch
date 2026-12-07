@@ -211,6 +211,14 @@
   },
   "虹色マーチ(chalkmessages)": {
    "seen": [
+    "https://chalkmessages.org/okinawa-activities/",
+    "https://chalkmessages.org/employment-support-in-niigata/",
+    "https://chalkmessages.org/femcare-in-utsunomiya/",
+    "https://chalkmessages.org/bonfire-cafe-in-tokyo/",
+    "https://chalkmessages.org/food-powder-processing/",
+    "https://chalkmessages.org/domestic-rice/",
+    "https://chalkmessages.org/plumbing-work-in-tokyo/",
+    "https://chalkmessages.org/tochigi-breeder/",
     "https://chalkmessages.org/kizugawa-animal-hospital/",
     "https://chalkmessages.org/support-for-the-elderly-in-nara/",
     "https://chalkmessages.org/nagoya-handyman-services/",
@@ -273,6 +281,7 @@
   },
   "ココイコ(cocoico)": {
    "seen": [
+    "https://cocoico.jp/places/lakeside-kitchen-tonton-533-hp2036/",
     "https://cocoico.jp/places/stservice-nagoya-533-du37331/",
     "https://cocoico.jp/places/sakura-daiko-kitakyushu-du33889/",
     "https://cocoico.jp/places/en-from-the-barber-hp5230/",
@@ -596,6 +605,12 @@
   },
   "暮らしアルバム": {
    "seen": [
+    "https://kurashi-album.com/company/11086/",
+    "https://kurashi-album.com/company/11085/",
+    "https://kurashi-album.com/company/11084/",
+    "https://kurashi-album.com/company/11082/",
+    "https://kurashi-album.com/company/11080/",
+    "https://kurashi-album.com/company/11078/",
     "https://kurashi-album.com/essay/insulation-installation-inspection-checkpoints/",
     "https://kurashi-album.com/company/11069/",
     "https://kurashi-album.com/company/11068/",
@@ -792,6 +807,6 @@
  },
  "quota": {
   "month": "2026-12",
-  "sent": 7
+  "sent": 8
  }
 }

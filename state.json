@@ -2,6 +2,7 @@
  "sites": {
   "みせコレ": {
    "seen": [
+    "https://mise-colle.com/46120/",
     "https://mise-colle.com/46068/",
     "https://mise-colle.com/46034/",
     "https://mise-colle.com/46046/",
@@ -211,6 +212,7 @@
   },
   "虹色マーチ(chalkmessages)": {
    "seen": [
+    "https://chalkmessages.org/logistics-processing-in-shizuoka/",
     "https://chalkmessages.org/okinawa-activities/",
     "https://chalkmessages.org/employment-support-in-niigata/",
     "https://chalkmessages.org/femcare-in-utsunomiya/",
@@ -376,6 +378,16 @@
   },
   "お店紹介ひとめ帳(btj-tech-lab)": {
    "seen": [
+    "https://btj-tech-lab.com/blog/2026/12/08/office-rh%ef%bd%9c%e9%9d%99%e5%b2%a1%e5%b8%82%e3%81%ae%e9%80%80%e8%81%b7%e4%bb%a3%e8%a1%8c%e6%a5%ad%e3%81%a8%e9%80%80%e8%81%b7%e6%89%8b%e7%b6%9a%e3%81%8d%e3%82%b5%e3%83%9d%e3%83%bc%e3%83%88/",
+    "https://btj-tech-lab.com/blog/2026/12/08/%e6%a0%aa%e5%bc%8f%e4%bc%9a%e7%a4%be%ef%bd%99%ef%bd%83%ef%bd%93%ef%bd%9c%e6%9d%be%e6%b1%9f%e5%b8%82%e3%81%ae%e5%a4%96%e6%a7%8b%e5%b7%a5%e4%ba%8b%e6%a5%ad%e3%81%a8%e4%bd%8f%e3%81%be%e3%81%84%e3%81%ae/",
+    "https://btj-tech-lab.com/blog/2026/12/08/%e3%83%8a%e3%83%81%e3%83%a5%e3%83%a9%e3%83%ab%e3%83%af%e3%82%a4%e3%83%b3-%e3%83%aa%e3%82%ab%e3%83%bcmorisawa%ef%bd%9c%e5%a4%9a%e6%91%a9%e5%b8%82%e3%81%ae%e3%83%af%e3%82%a4%e3%83%b3%e3%82%b7%e3%83%a7/",
+    "https://btj-tech-lab.com/blog/2026/12/08/%e6%95%b4%e4%bd%93%e9%99%a2-%e7%90%a5%e7%8f%80%ef%bd%9c%e6%9d%b1%e4%ba%ac%e9%83%bd%e5%8c%97%e5%8c%ba%e3%81%ae%e6%95%b4%e4%bd%93%e9%99%a2%e3%81%a7%e5%8f%96%e3%82%8a%e7%b5%84%e3%82%80%e9%81%8b%e5%8b%95/",
+    "https://btj-tech-lab.com/blog/2026/12/08/%e3%83%8d%e3%82%af%e3%82%b9%e3%83%88%e3%82%b9%e3%83%86%e3%83%bc%e3%82%b8%e5%9b%bd%e9%9a%9b%e8%a1%8c%e6%94%bf%e6%9b%b8%e5%a3%ab%e4%ba%8b%e5%8b%99%e6%89%80%ef%bd%9c%e6%b8%8b%e8%b0%b7%e5%8c%ba%e3%81%ae/",
+    "https://btj-tech-lab.com/blog/2026/12/08/yuuki%e7%a4%be%e4%bc%9a%e4%bf%9d%e9%99%ba%e5%8a%b4%e5%8b%99%e5%a3%ab%e3%83%bbfp%e4%ba%8b%e5%8b%99%e6%89%80%ef%bd%9c%e8%8d%92%e5%b0%be%e5%b8%82%e3%81%ae%e7%a4%be%e4%bc%9a%e4%bf%9d%e9%99%ba%e5%8a%b4/",
+    "https://btj-tech-lab.com/blog/2026/12/08/%e6%a0%aa%e5%bc%8f%e4%bc%9a%e7%a4%be%e5%b2%a1%e9%83%a8%e5%b7%a5%e5%8b%99%e5%ba%97%ef%bd%9c%e5%8c%97%e4%b9%9d%e5%b7%9e%e5%b8%82%e3%81%ae%e5%b7%a5%e5%8b%99%e5%ba%97%e3%81%a8%e4%bd%8f%e3%81%be%e3%81%84/",
+    "https://btj-tech-lab.com/blog/2026/12/08/nois%ef%bd%9c%e5%a4%a7%e6%9d%b1%e5%b8%82%e3%81%ae%e7%be%8e%e5%ae%b9%e5%ae%a4%e3%81%a8%e9%ab%aa%e8%b3%aa%e6%94%b9%e5%96%84%e3%83%bb%e3%83%98%e3%82%a2%e3%82%b1%e3%82%a2/",
+    "https://btj-tech-lab.com/blog/2026/12/08/%e6%9c%89%e9%99%90%e4%bc%9a%e7%a4%be%e5%b2%a1%e6%9c%ac%e5%b7%a5%e6%a5%ad%e6%89%80%ef%bd%9c%e4%b8%ad%e9%87%8e%e5%8c%ba%e3%81%ae%e6%b0%b4%e9%81%93%e4%bf%ae%e7%90%86%e6%a5%ad%e3%81%a8%e6%8e%92%e6%b0%b4/",
+    "https://btj-tech-lab.com/blog/2026/12/08/%e6%b2%a1%e5%85%a5%e3%83%a9%e3%83%9c%ef%bd%9c%e4%b8%ad%e9%87%8e%e5%8c%ba%e3%81%ae%e8%87%aa%e7%bf%92%e5%ae%a4%e3%81%a8%e9%9b%86%e4%b8%ad%e7%92%b0%e5%a2%83%e3%82%92%e6%94%af%e3%81%88%e3%82%8b%e4%bb%95/",
     "https://btj-tech-lab.com/blog/2026/12/03/%e6%a8%aa%e6%b5%9c%e5%b8%82%e3%81%ae%e6%ad%af%e7%a7%91%e6%8a%80%e5%b7%a5%e6%89%80-%e5%8a%a0%e8%97%a4%e3%83%87%e3%83%b3%e3%82%bf%e3%83%ab%e3%83%86%e3%82%af%e3%83%8b%e3%83%83%e3%82%af%e3%81%8c%e6%89%8b/",
     "https://btj-tech-lab.com/blog/2026/12/03/%e9%87%91%e6%b2%a2%e5%b8%82%e3%81%ae%e5%8f%a4%e7%9d%80%e5%b1%8bsui%e9%87%91%e6%b2%a2%e5%ba%97%e3%81%a7%e6%a5%bd%e3%81%97%e3%82%80%e3%83%a1%e3%83%b3%e3%82%ba%e3%83%bb%e3%83%ac%e3%83%87%e3%82%a3/",
     "https://btj-tech-lab.com/blog/2026/12/03/%e5%90%8d%e5%8f%a4%e5%b1%8b%e5%b8%82%e5%ae%88%e5%b1%b1%e5%8c%ba%e3%81%ae%e9%9b%bb%e6%b0%97%e5%b7%a5%e4%ba%8b%e6%a5%ad%e3%82%b9%e3%83%aa%e3%83%bc%e3%82%a8%e3%82%b9%e3%81%a8%e5%bb%ba%e7%89%a9%e8%a8%ad/",
@@ -807,6 +819,6 @@
  },
  "quota": {
   "month": "2026-12",
-  "sent": 8
+  "sent": 9
  }
 }

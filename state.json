@@ -378,6 +378,7 @@
   },
   "お店紹介ひとめ帳(btj-tech-lab)": {
    "seen": [
+    "https://btj-tech-lab.com/blog/2026/12/08/%e8%96%aa%e7%81%ab-%e5%98%89%e5%a4%9a%e5%a6%bb-%e5%92%8c%e9%a3%9f-%e8%87%aa%e7%94%b1%e3%81%8c%e4%b8%98%ef%bd%9c%e7%9b%ae%e9%bb%92%e5%8c%ba%e3%81%ae%e5%92%8c%e9%a3%9f%e3%81%a8%e8%96%aa%e7%81%ab/",
     "https://btj-tech-lab.com/blog/2026/12/08/office-rh%ef%bd%9c%e9%9d%99%e5%b2%a1%e5%b8%82%e3%81%ae%e9%80%80%e8%81%b7%e4%bb%a3%e8%a1%8c%e6%a5%ad%e3%81%a8%e9%80%80%e8%81%b7%e6%89%8b%e7%b6%9a%e3%81%8d%e3%82%b5%e3%83%9d%e3%83%bc%e3%83%88/",
     "https://btj-tech-lab.com/blog/2026/12/08/%e6%a0%aa%e5%bc%8f%e4%bc%9a%e7%a4%be%ef%bd%99%ef%bd%83%ef%bd%93%ef%bd%9c%e6%9d%be%e6%b1%9f%e5%b8%82%e3%81%ae%e5%a4%96%e6%a7%8b%e5%b7%a5%e4%ba%8b%e6%a5%ad%e3%81%a8%e4%bd%8f%e3%81%be%e3%81%84%e3%81%ae/",
     "https://btj-tech-lab.com/blog/2026/12/08/%e3%83%8a%e3%83%81%e3%83%a5%e3%83%a9%e3%83%ab%e3%83%af%e3%82%a4%e3%83%b3-%e3%83%aa%e3%82%ab%e3%83%bcmorisawa%ef%bd%9c%e5%a4%9a%e6%91%a9%e5%b8%82%e3%81%ae%e3%83%af%e3%82%a4%e3%83%b3%e3%82%b7%e3%83%a7/",
@@ -617,6 +618,13 @@
   },
   "暮らしアルバム": {
    "seen": [
+    "https://kurashi-album.com/essay/chijawabari-building-position-tips/",
+    "https://kurashi-album.com/company/11102/",
+    "https://kurashi-album.com/company/11100/",
+    "https://kurashi-album.com/company/11098/",
+    "https://kurashi-album.com/company/11096/",
+    "https://kurashi-album.com/company/11094/",
+    "https://kurashi-album.com/company/11092/",
     "https://kurashi-album.com/company/11086/",
     "https://kurashi-album.com/company/11085/",
     "https://kurashi-album.com/company/11084/",
@@ -819,6 +827,6 @@
  },
  "quota": {
   "month": "2026-12",
-  "sent": 9
+  "sent": 10
  }
 }

@@ -302,6 +302,7 @@
   },
   "ココイコ(cocoico)": {
    "seen": [
+    "https://cocoico.jp/places/tamashiro-tempura-nakijin-470-13750/",
     "https://cocoico.jp/places/kuju-villa-kokonoe-470-14501/",
     "https://cocoico.jp/places/oobakougyo-kagoshima-470-14503/",
     "https://cocoico.jp/places/riyou-sakamoto-kasukabe-470-14504/",
@@ -678,6 +679,10 @@
   },
   "暮らしアルバム": {
    "seen": [
+    "https://kurashi-album.com/company/11124/",
+    "https://kurashi-album.com/company/11122/",
+    "https://kurashi-album.com/company/11120/",
+    "https://kurashi-album.com/company/11118/",
     "https://kurashi-album.com/company/11116/",
     "https://kurashi-album.com/company/11109/",
     "https://kurashi-album.com/company/11106/",
@@ -892,6 +897,6 @@
  },
  "quota": {
   "month": "2026-12",
-  "sent": 13
+  "sent": 14
  }
 }

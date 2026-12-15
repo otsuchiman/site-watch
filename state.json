@@ -437,6 +437,9 @@
   },
   "お店紹介ひとめ帳(btj-tech-lab)": {
    "seen": [
+    "https://btj-tech-lab.com/blog/2026/12/15/%e3%82%a2%e3%83%95%e3%82%a7%e3%82%af%e3%82%b7%e3%83%a7%e3%83%b3%e5%ae%88%e5%b1%b1%e5%ba%97%ef%bd%9c%e5%90%8d%e5%8f%a4%e5%b1%8b%e5%b8%82%e5%ae%88%e5%b1%b1%e5%8c%ba%e3%81%ae%e7%be%8e%e5%ae%b9%e5%ae%a4/",
+    "https://btj-tech-lab.com/blog/2026/12/15/%e3%82%a8%e3%82%b9%e3%83%86%e3%83%86%e3%82%a3%e3%83%83%e3%82%af%e3%82%b5%e3%83%ad%e3%83%b3-brillantia%ef%bd%9c%e9%b9%bf%e5%b6%8b%e5%b8%82%e3%81%ae%e3%83%95%e3%82%a7%e3%82%a4%e3%82%b7%e3%83%a3%e3%83%ab/",
+    "https://btj-tech-lab.com/blog/2026/12/15/sano-_dea%ef%bd%9c%e5%8c%97%e4%b9%9d%e5%b7%9e%e5%b8%82%e5%85%ab%e5%b9%a1%e8%a5%bf%e5%8c%ba%e3%81%ae%e3%83%aa%e3%83%a9%e3%82%af%e3%82%bc%e3%83%bc%e3%82%b7%e3%83%a7%e3%83%b3%e3%82%b5%e3%83%ad%e3%83%b3/",
     "https://btj-tech-lab.com/blog/2026/12/11/%e8%a5%bf%e7%94%b0%e6%a9%9f%e5%b7%a5%e6%a0%aa%e5%bc%8f%e4%bc%9a%e7%a4%be%ef%bd%9c%e5%ae%87%e5%9f%8e%e5%b8%82%e3%81%ae%e9%9b%bb%e6%b0%97%e5%b7%a5%e4%ba%8b%e6%a5%ad%e3%81%a8%e8%a8%ad%e5%82%99%e6%96%bd/",
     "https://btj-tech-lab.com/blog/2026/12/11/%e3%83%8b%e3%82%b3s%e3%82%ad%e3%83%83%e3%83%81%e3%83%b3%ef%bd%9c%e6%9c%ad%e5%b9%8c%e5%b8%82%e6%9d%b1%e5%8c%ba%e3%81%ae%e3%82%ad%e3%83%83%e3%83%81%e3%83%b3%e3%82%ab%e3%83%bc%e3%81%a8%e3%83%9b/",
     "https://btj-tech-lab.com/blog/2026/12/11/dripdraw%ef%bd%9c%e9%ab%98%e5%b4%8e%e5%b8%82%e3%81%ae%e3%82%ab%e3%83%bc%e3%83%89%e3%82%b7%e3%83%a7%e3%83%83%e3%83%97%e3%81%a8tcg%e3%81%ae%e6%a5%bd%e3%81%97%e3%81%bf%e6%96%b9/",
@@ -716,6 +719,14 @@
   },
   "暮らしアルバム": {
    "seen": [
+    "https://kurashi-album.com/essay/rebar-anchorage-inspection-corrective-steps/",
+    "https://kurashi-album.com/company/11178/",
+    "https://kurashi-album.com/company/11177/",
+    "https://kurashi-album.com/company/11176/",
+    "https://kurashi-album.com/company/11175/",
+    "https://kurashi-album.com/company/11174/",
+    "https://kurashi-album.com/company/11173/",
+    "https://kurashi-album.com/essay/building-lifespan-legal-vs-actual-depreciation-loan-trap/",
     "https://kurashi-album.com/company/11166/",
     "https://kurashi-album.com/company/11164/",
     "https://kurashi-album.com/company/11162/",
@@ -947,6 +958,6 @@
  },
  "quota": {
   "month": "2026-12",
-  "sent": 16
+  "sent": 17
  }
 }

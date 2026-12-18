@@ -360,6 +360,7 @@
   },
   "ココイコ(cocoico)": {
    "seen": [
+    "https://cocoico.jp/places/keito-odawara/",
     "https://cocoico.jp/places/otsuka-seitai-higashiikebukuro/",
     "https://cocoico.jp/places/hanamaru-chiffon-sanjo/",
     "https://cocoico.jp/places/yakiniku-nara-du39458/",
@@ -1056,6 +1057,6 @@
  },
  "quota": {
   "month": "2026-12",
-  "sent": 24
+  "sent": 25
  }
 }

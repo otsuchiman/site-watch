@@ -360,6 +360,9 @@
   },
   "ココイコ(cocoico)": {
    "seen": [
+    "https://cocoico.jp/places/otsuka-seitai-higashiikebukuro/",
+    "https://cocoico.jp/places/hanamaru-chiffon-sanjo/",
+    "https://cocoico.jp/places/yakiniku-nara-du39458/",
     "https://cocoico.jp/places/jinryumaru-toyama/",
     "https://cocoico.jp/places/mma-gym-rsp-suita/",
     "https://cocoico.jp/places/onaka-jinja-hitachiota-hp1295/",
@@ -796,6 +799,10 @@
   },
   "暮らしアルバム": {
    "seen": [
+    "https://kurashi-album.com/essay/reform-construction-insurance-checklist/",
+    "https://kurashi-album.com/company/11232/",
+    "https://kurashi-album.com/company/11230/",
+    "https://kurashi-album.com/company/11226/",
     "https://kurashi-album.com/company/11224/",
     "https://kurashi-album.com/company/11216/",
     "https://kurashi-album.com/company/11215/",
@@ -1049,6 +1056,6 @@
  },
  "quota": {
   "month": "2026-12",
-  "sent": 23
+  "sent": 24
  }
 }

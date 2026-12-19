@@ -360,6 +360,8 @@
   },
   "ココイコ(cocoico)": {
    "seen": [
+    "https://cocoico.jp/places/island-mikan-shiba-nakajima/",
+    "https://cocoico.jp/places/nikulab-ichimi-soen/",
     "https://cocoico.jp/places/keito-odawara/",
     "https://cocoico.jp/places/otsuka-seitai-higashiikebukuro/",
     "https://cocoico.jp/places/hanamaru-chiffon-sanjo/",
@@ -1057,6 +1059,6 @@
  },
  "quota": {
   "month": "2026-12",
-  "sent": 25
+  "sent": 26
  }
 }

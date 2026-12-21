@@ -812,6 +812,8 @@
   },
   "暮らしアルバム": {
    "seen": [
+    "https://kurashi-album.com/company/11241/",
+    "https://kurashi-album.com/company/11239/",
     "https://kurashi-album.com/company/11237/",
     "https://kurashi-album.com/company/11235/",
     "https://kurashi-album.com/essay/reform-construction-insurance-checklist/",
@@ -1071,6 +1073,6 @@
  },
  "quota": {
   "month": "2026-12",
-  "sent": 27
+  "sent": 28
  }
 }

@@ -379,6 +379,11 @@
   },
   "ココイコ(cocoico)": {
    "seen": [
+    "https://cocoico.jp/places/tatsu-shinkyu-yokohama-533-du33075/",
+    "https://cocoico.jp/places/lodge-yatsugane-hp652-ps/",
+    "https://cocoico.jp/places/hokusai-kitami-533-du36991/",
+    "https://cocoico.jp/places/mozclean-ueda-533-du36053/",
+    "https://cocoico.jp/places/mtberry-okunikko-533-du34060/",
     "https://cocoico.jp/places/aroly-sagamino-zama-du40224/",
     "https://cocoico.jp/places/pension-aura-533-du36172/",
     "https://cocoico.jp/places/ponopono-acai-yonago/",
@@ -1130,6 +1135,6 @@
  },
  "quota": {
   "month": "2026-12",
-  "sent": 32
+  "sent": 33
  }
 }

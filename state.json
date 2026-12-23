@@ -363,6 +363,7 @@
   },
   "ココイコ(cocoico)": {
    "seen": [
+    "https://cocoico.jp/places/pension-aura-533-du36172/",
     "https://cocoico.jp/places/ponopono-acai-yonago/",
     "https://cocoico.jp/places/shunkei-sakaba-orso-takamatsu/",
     "https://cocoico.jp/places/honda-seikotsuin-matsushima-du39645/",
@@ -829,6 +830,12 @@
   },
   "暮らしアルバム": {
    "seen": [
+    "https://kurashi-album.com/company/11274/",
+    "https://kurashi-album.com/company/11272/",
+    "https://kurashi-album.com/company/11270/",
+    "https://kurashi-album.com/company/11267/",
+    "https://kurashi-album.com/company/11266/",
+    "https://kurashi-album.com/company/11264/",
     "https://kurashi-album.com/essay/attic-ventilation-condensation-countermeasures/",
     "https://kurashi-album.com/company/11262/",
     "https://kurashi-album.com/company/11260/",
@@ -1100,6 +1107,6 @@
  },
  "quota": {
   "month": "2026-12",
-  "sent": 30
+  "sent": 31
  }
 }

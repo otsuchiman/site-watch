@@ -2,6 +2,22 @@
  "sites": {
   "みせコレ": {
    "seen": [
+    "https://mise-colle.com/47040/",
+    "https://mise-colle.com/47023/",
+    "https://mise-colle.com/47013/",
+    "https://mise-colle.com/46992/",
+    "https://mise-colle.com/46986/",
+    "https://mise-colle.com/46975/",
+    "https://mise-colle.com/46965/",
+    "https://mise-colle.com/46955/",
+    "https://mise-colle.com/46945/",
+    "https://mise-colle.com/46935/",
+    "https://mise-colle.com/46933/",
+    "https://mise-colle.com/46925/",
+    "https://mise-colle.com/46887/",
+    "https://mise-colle.com/46877/",
+    "https://mise-colle.com/46875/",
+    "https://mise-colle.com/46865/",
     "https://mise-colle.com/46855/",
     "https://mise-colle.com/46847/",
     "https://mise-colle.com/46837/",
@@ -363,6 +379,7 @@
   },
   "ココイコ(cocoico)": {
    "seen": [
+    "https://cocoico.jp/places/aroly-sagamino-zama-du40224/",
     "https://cocoico.jp/places/pension-aura-533-du36172/",
     "https://cocoico.jp/places/ponopono-acai-yonago/",
     "https://cocoico.jp/places/shunkei-sakaba-orso-takamatsu/",
@@ -830,6 +847,12 @@
   },
   "暮らしアルバム": {
    "seen": [
+    "https://kurashi-album.com/company/11288/",
+    "https://kurashi-album.com/company/11286/",
+    "https://kurashi-album.com/company/11284/",
+    "https://kurashi-album.com/company/11282/",
+    "https://kurashi-album.com/company/11280/",
+    "https://kurashi-album.com/company/11278/",
     "https://kurashi-album.com/company/11274/",
     "https://kurashi-album.com/company/11272/",
     "https://kurashi-album.com/company/11270/",
@@ -1107,6 +1130,6 @@
  },
  "quota": {
   "month": "2026-12",
-  "sent": 31
+  "sent": 32
  }
 }

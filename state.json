@@ -379,6 +379,17 @@
   },
   "ココイコ(cocoico)": {
    "seen": [
+    "https://cocoico.jp/places/tatami-osakaya-kotohira-533-du39893/",
+    "https://cocoico.jp/places/izumiya-shokudo-ichikawa-533-du39892/",
+    "https://cocoico.jp/places/santos-kamioka-533-du36315/",
+    "https://cocoico.jp/places/moon-honjo-470-12545/",
+    "https://cocoico.jp/places/shuhara-seikotsuin-kameoka-533-du40517/",
+    "https://cocoico.jp/places/moumou-tateshina-533-du40498/",
+    "https://cocoico.jp/places/okaeri-gohan-kobe-533-du40186/",
+    "https://cocoico.jp/places/ichiryu-kahoku-533-du39637/",
+    "https://cocoico.jp/places/kumonofuji-sekkotsuin-sendai-533-du39469/",
+    "https://cocoico.jp/places/bonbon-cafe-minamialps-533-du38975/",
+    "https://cocoico.jp/places/tobusakana-shimokitazawa-533-8724/",
     "https://cocoico.jp/places/tatsu-shinkyu-yokohama-533-du33075/",
     "https://cocoico.jp/places/lodge-yatsugane-hp652-ps/",
     "https://cocoico.jp/places/hokusai-kitami-533-du36991/",
@@ -515,6 +526,9 @@
   },
   "お店紹介ひとめ帳(btj-tech-lab)": {
    "seen": [
+    "https://btj-tech-lab.com/blog/2026/12/24/seek-link%ef%bd%9c%e5%b2%a1%e5%b4%8e%e5%b8%82%e3%81%ae%e4%b8%ad%e5%8f%a4%e8%bb%8a%e8%b2%a9%e5%a3%b2%e5%ba%97%e3%81%a8%e6%b3%a8%e6%96%87%e8%b2%a9%e5%a3%b2%e3%81%ae%e4%bb%95%e7%b5%84%e3%81%bf/",
+    "https://btj-tech-lab.com/blog/2026/12/24/crepebar-mill%ef%bd%9c%e5%b2%b8%e5%92%8c%e7%94%b0%e5%b8%82%e3%81%ae%e3%82%ab%e3%83%95%e3%82%a7%e3%81%a8%e9%a3%9f%e4%ba%8b%e3%83%bb%e3%82%b9%e3%82%a4%e3%83%bc%e3%83%84%e3%81%ae%e6%a5%bd%e3%81%97/",
+    "https://btj-tech-lab.com/blog/2026/12/24/%e6%a0%aa%e5%bc%8f%e4%bc%9a%e7%a4%beshindenko%ef%bd%9c%e6%96%b0%e6%bd%9f%e5%b8%82%e3%81%ae%e9%9b%bb%e6%b0%97%e5%b7%a5%e4%ba%8b%e6%a5%ad%e3%81%a8%e9%9b%bb%e6%b0%97%e8%a8%ad%e5%82%99%e6%96%bd%e5%b7%a5/",
     "https://btj-tech-lab.com/blog/2026/12/22/%e7%b7%8f%e5%90%88%e6%8e%a2%e5%81%b5%e7%a4%be%e3%82%aa%e3%83%ab%e3%82%ab%e3%82%b8%e3%83%a3%e3%83%91%e3%83%b3%e9%95%b7%e9%87%8e-%e4%bd%90%e4%b9%85%e5%ba%97%ef%bd%9c%e4%bd%90%e4%b9%85%e5%b8%82%e3%81%ae/",
     "https://btj-tech-lab.com/blog/2026/12/22/%e8%b1%9a%e3%81%97%e3%82%83%e3%81%b6%e5%85%8b%e8%b3%a2%ef%bd%9c%e5%8f%b0%e6%9d%b1%e5%8c%ba%e6%b5%85%e8%8d%89%e6%a9%8b%e3%81%ae%e5%b1%85%e9%85%92%e5%b1%8b%e3%81%a7%e5%91%b3%e3%82%8f%e3%81%86%e5%8d%97/",
     "https://btj-tech-lab.com/blog/2026/12/22/%e5%82%99%e5%89%8d%e7%84%bc-%e9%99%b6%e5%90%89%ef%bd%9c%e5%82%99%e5%89%8d%e5%b8%82%e3%81%ae%e9%99%b6%e5%99%a8%e5%b0%82%e9%96%80%e5%ba%97%e3%81%a8%e5%82%99%e5%89%8d%e7%84%bc%e3%81%ae%e9%ad%85%e5%8a%9b/",
@@ -852,6 +866,7 @@
   },
   "暮らしアルバム": {
    "seen": [
+    "https://kurashi-album.com/company/11290/",
     "https://kurashi-album.com/company/11288/",
     "https://kurashi-album.com/company/11286/",
     "https://kurashi-album.com/company/11284/",
@@ -1135,6 +1150,6 @@
  },
  "quota": {
   "month": "2026-12",
-  "sent": 33
+  "sent": 34
  }
 }

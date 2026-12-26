@@ -381,6 +381,8 @@
   },
   "ココイコ(cocoico)": {
    "seen": [
+    "https://cocoico.jp/places/kikuya-honten-sapporo-533-du38892/",
+    "https://cocoico.jp/places/huwan-kokurakita-470-14795/",
     "https://cocoico.jp/places/yosa-park-saveurs-uji-533-du40215/",
     "https://cocoico.jp/places/ganso-tendo-kanko-kajuen-533-8674/",
     "https://cocoico.jp/places/caligari-curry-kanazawa-533-du40330/",
@@ -1182,6 +1184,6 @@
  },
  "quota": {
   "month": "2026-12",
-  "sent": 37
+  "sent": 38
  }
 }

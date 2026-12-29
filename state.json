@@ -925,6 +925,9 @@
   },
   "暮らしアルバム": {
    "seen": [
+    "https://kurashi-album.com/company/11324/",
+    "https://kurashi-album.com/company/11322/",
+    "https://kurashi-album.com/company/11320/",
     "https://kurashi-album.com/company/11318/",
     "https://kurashi-album.com/company/11316/",
     "https://kurashi-album.com/essay/anchor-bolt-inspection-new-house/",
@@ -1221,6 +1224,6 @@
  },
  "quota": {
   "month": "2026-12",
-  "sent": 42
+  "sent": 43
  }
 }

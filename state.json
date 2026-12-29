@@ -2,6 +2,8 @@
  "sites": {
   "みせコレ": {
    "seen": [
+    "https://mise-colle.com/47245/",
+    "https://mise-colle.com/47235/",
     "https://mise-colle.com/47223/",
     "https://mise-colle.com/47221/",
     "https://mise-colle.com/47211/",
@@ -1219,6 +1221,6 @@
  },
  "quota": {
   "month": "2026-12",
-  "sent": 41
+  "sent": 42
  }
 }

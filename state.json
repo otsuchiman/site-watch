@@ -925,6 +925,7 @@
   },
   "暮らしアルバム": {
    "seen": [
+    "https://kurashi-album.com/company/11328/",
     "https://kurashi-album.com/company/11324/",
     "https://kurashi-album.com/company/11322/",
     "https://kurashi-album.com/company/11320/",
@@ -1224,6 +1225,6 @@
  },
  "quota": {
   "month": "2026-12",
-  "sent": 43
+  "sent": 44
  }
 }
